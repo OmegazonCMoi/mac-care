@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 336" width="1200" height="336" role="img" aria-label="mac-care">
+  <clipPath id="bar"><rect x="40" y="226" width="1118" height="52" rx="12"/></clipPath>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="36" y="74" font-size="68" font-weight="700" letter-spacing="-2" fill="#1C1F23">mac-care</text>
+    <g font-size="19">
+      <text x="404.2" y="112" text-anchor="end" fill="#1C1F23" font-weight="600">Unused dev caches</text>
+      <text x="404.2" y="136" text-anchor="end" fill="#59636E">26.3 GB planned</text>
+      <text x="430.2" y="112" fill="#1C1F23" font-weight="600">Old AI sessions</text>
+      <text x="430.2" y="136" fill="#59636E">16.4 GB planned</text>
+      <text x="1158" y="188" text-anchor="end" fill="#1C1F23" font-weight="600">126.7 GB after the plan</text>
+    </g>
+    <rect x="303.2" y="150" width="111.1" height="52" rx="6" fill="#2F7DE1" transform="rotate(-2.5 358.7 176)"/><rect x="418.2" y="150" width="67.8" height="52" rx="6" fill="#EE7328" transform="rotate(3 452.1 176)"/>
+    <g clip-path="url(#bar)"><rect x="40.0" y="226" width="146.8" height="52" fill="#E5484D"/><rect x="188.8" y="226" width="110.4" height="52" fill="#2F7DE1"/><rect x="304.2" y="227.5" width="109.1" height="49" rx="6" fill="none" stroke="#8C959F" stroke-width="2" stroke-dasharray="6 6"/><rect x="419.2" y="227.5" width="65.8" height="49" rx="6" fill="none" stroke="#8C959F" stroke-width="2" stroke-dasharray="6 6"/><rect x="488.0" y="226" width="44.4" height="52" fill="#EE7328"/><rect x="534.4" y="226" width="129.2" height="52" fill="#C98A00"/><rect x="665.6" y="226" width="124.9" height="52" fill="#A9B1BA"/><rect x="792.5" y="226" width="365.5" height="52" fill="#E6E9ED"/></g>
+    <text x="1138" y="259" text-anchor="end" font-size="19" fill="#59636E">84 GB free</text>
+    <circle cx="46" cy="307" r="6" fill="#E5484D"/><text x="60" y="313" font-size="17" fill="#59636E">Applications</text><circle cx="194" cy="307" r="6" fill="#2F7DE1"/><text x="208" y="313" font-size="17" fill="#59636E">Development</text><circle cx="344" cy="307" r="6" fill="#EE7328"/><text x="358" y="313" font-size="17" fill="#59636E">AI tools</text><circle cx="456" cy="307" r="6" fill="#C98A00"/><text x="470" y="313" font-size="17" fill="#59636E">Large files</text><circle cx="590" cy="307" r="6" fill="#A9B1BA"/><text x="604" y="313" font-size="17" fill="#59636E">macOS</text>
+  </g>
+</svg>
