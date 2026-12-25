@@ -25,17 +25,17 @@ You need Claude Code, macOS 15 or later, and Apple's `python3` (`xcode-select --
 
 ## Modules
 
-`/mac-care` alone runs a full checkup and asks where to start. Add a module name to go straight to it. Claude answers in the language you write in.
+`/mac-care` alone runs a full checkup and asks where to start. Add a module name to go straight to it, for example `/mac-care ai`. Claude answers in the language you write in.
 
-| | Command | What it looks at |
-| :-: | :- | :- |
-| <img src="assets/icons/cleanup.svg" width="36" alt=""> | `/mac-care cleanup` | App caches, logs older than 30 days, data left behind by apps you removed |
-| <img src="assets/icons/ai.svg" width="36" alt=""> | `/mac-care ai` | Past Claude Code sessions, replaced versions of Codex and Cursor Agent, local models |
-| <img src="assets/icons/large-files.svg" width="36" alt=""> | `/mac-care large-files` | Files of 100 MB and up, selected for you in the Finder. You do the sorting |
-| <img src="assets/icons/apps.svg" width="36" alt=""> | `/mac-care apps` | Apps by size and last opening, with the commands and services tied to them |
-| <img src="assets/icons/startup.svg" width="36" alt=""> | `/mac-care startup` | Login items, background services, launch files whose program is gone |
-| <img src="assets/icons/performance.svg" width="36" alt=""> | `/mac-care performance` | Memory, swap, processor, uptime, and which maintenance task fits your symptom |
-| <img src="assets/icons/dev.svg" width="36" alt=""> | `/mac-care dev` | npm, Homebrew, CocoaPods, NuGet, Cargo, Xcode, simulators, Docker build cache |
+| Module | What it looks at |
+| :- | :- |
+| `cleanup` | App caches, logs older than 30 days, data left behind by apps you removed |
+| `ai` | Past Claude Code sessions, replaced versions of Codex and Cursor Agent, local models |
+| `large-files` | Files of 100 MB and up, selected for you in the Finder. You do the sorting |
+| `apps` | Apps by size and last opening, with the commands and services tied to them |
+| `startup` | Login items, background services, launch files whose program is gone |
+| `performance` | Memory, swap, processor, uptime, and which maintenance task fits your symptom |
+| `dev` | npm, Homebrew, CocoaPods, NuGet, Cargo, Xcode, simulators, Docker build cache |
 
 ## How a cleanup goes
 
